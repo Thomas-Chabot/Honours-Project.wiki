@@ -1,0 +1,1 @@
+1. Suspense. Players should constantly feel suspense, like they need to be quick in their movements.
